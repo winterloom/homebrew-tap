@@ -3,28 +3,28 @@
 class Typeanvil < Formula
   desc "AI-first HTML/Markdown to PDF typesetting engine"
   homepage "https://github.com/winterloom/typeanvil"
-  version "2026.11.0"
+  version "2026.12.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/winterloom/typeanvil/releases/download/v2026.11.0/typeanvil-2026.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9568523f274110d8808b03b53ace303a264c63c7e8ec2e3922fe8d62aa0a739d"
+      url "https://github.com/winterloom/typeanvil/releases/download/v2026.12.0/typeanvil-2026.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "2f355452ae4b0472c17652e098bf3b0e51e56c61ef51c8808e2314bb6de213dd"
     end
     on_intel do
-      url "https://github.com/winterloom/typeanvil/releases/download/v2026.11.0/typeanvil-2026.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "616c8a45fe4b5dc4db87a42a12cc3666ec655c98a9137e59bb34905d214f7b81"
+      url "https://github.com/winterloom/typeanvil/releases/download/v2026.12.0/typeanvil-2026.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "87f76e6e135582fe6b7233c1df7ce25ee35d9c301723f115626231ae50f8a15c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/winterloom/typeanvil/releases/download/v2026.11.0/typeanvil-2026.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0652bb15a01502963b14d50e31b764330b905df0d6f5a1b53a888f511e963326"
+      url "https://github.com/winterloom/typeanvil/releases/download/v2026.12.0/typeanvil-2026.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "dbecc1243b75833c4b280a9f1f66550102acab65f5a37d25c2a0825ebb913b14"
     end
     on_intel do
-      url "https://github.com/winterloom/typeanvil/releases/download/v2026.11.0/typeanvil-2026.11.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "6182c5d2aef9f455c22497aec08fef8121111306a391d9a6cd468e8fe20dea6b"
+      url "https://github.com/winterloom/typeanvil/releases/download/v2026.12.0/typeanvil-2026.12.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e4619997e2f41accea607bed20cc1b14a54e0227b3ac6387ad4e1d84ec5ec244"
     end
   end
 
